@@ -1,1 +1,0 @@
-# leenakyung-portfolio
